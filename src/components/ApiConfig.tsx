@@ -30,7 +30,7 @@ export default function ApiConfig({
     setError(null);
 
     try {
-      const health = await checkHealth(apiUrl.trim());
+      const health = await checkHealth();
       setIsConnected(true);
       setModelInfo({ model: health.model, accuracy: health.accuracy });
     } catch (err: unknown) {
